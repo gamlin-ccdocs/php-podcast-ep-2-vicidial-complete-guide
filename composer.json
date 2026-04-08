@@ -1,0 +1,32 @@
+{
+    "name": "vicistack/podcast-ep-2-vicidial-complete-guide",
+    "description": "Podcast Ep. 2: VICIdial: The Complete Guide to Open-Source Call Center Software",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "podcast",
+        "vicidial",
+        "complete",
+        "guide"
+    ],
+    "homepage": "https://vicistack.com/blog/podcast-ep-2-vicidial-complete-guide/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\PodcastEp2VicidialCompleteGuide\\": "src/"
+        }
+    }
+}
